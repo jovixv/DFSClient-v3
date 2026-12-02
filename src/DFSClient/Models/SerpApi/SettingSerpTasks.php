@@ -148,7 +148,7 @@ class SettingSerpTasks extends AbstractModel
     }
 
 	/**
-	 * for google/organic
+	 * for google/organic, google/websearch
 	 * @param bool $group_organic_results
 	 * @return $this
 	 */
@@ -356,6 +356,8 @@ class SettingSerpTasks extends AbstractModel
     }
 
 	/**
+	 * for google/organic
+	 * not supported for google/websearch
 	 * @param int $peopleAlsoAskClickDepth
 	 * @return $this
 	 */
@@ -417,6 +419,7 @@ class SettingSerpTasks extends AbstractModel
 
 	/**
 	 * for google/organic
+	 * not supported for google/websearch
 	 * @param bool $load_async_ai_overview
 	 * @return $this
 	 */
@@ -428,6 +431,7 @@ class SettingSerpTasks extends AbstractModel
 
 	/**
 	 * for google/organic
+	 * not supported for google/websearch
 	 * @param bool $expand_ai_overview
 	 * @return $this
 	 */
@@ -438,7 +442,7 @@ class SettingSerpTasks extends AbstractModel
 	}
 
 	/**
-	 * for google/organic, google/search_by_image, google/news, google/local_finder
+	 * for google/organic, google/search_by_image, google/news, google/local_finder, google/websearch
 	 * @param bool $resolve_goto_urls
 	 * @return $this
 	 */
@@ -450,6 +454,7 @@ class SettingSerpTasks extends AbstractModel
 
 	/**
 	 * for google/organic
+	 * not supported for google/websearch
 	 * @param bool $resolve_poisoned_results
 	 * @return $this
 	 */

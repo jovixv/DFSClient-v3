@@ -149,6 +149,7 @@ class SettingSerpLiveHtml extends AbstractModel
 
 	/**
 	 * for google/organic
+	 * not supported for google/websearch
 	 * @param bool $load_async_ai_overview
 	 * @return $this
 	 */
@@ -160,6 +161,7 @@ class SettingSerpLiveHtml extends AbstractModel
 
 	/**
 	 * for google/organic
+	 * not supported for google/websearch
 	 * @param bool $expand_ai_overview
 	 * @return $this
 	 */
@@ -170,7 +172,7 @@ class SettingSerpLiveHtml extends AbstractModel
 	}
 
 	/**
-	 * for google/organic, google/search_by_image, google/news, google/local_finder
+	 * for google/organic, google/search_by_image, google/news, google/local_finder, google/websearch
 	 * @param bool $resolve_goto_urls
 	 * @return $this
 	 */
@@ -182,6 +184,7 @@ class SettingSerpLiveHtml extends AbstractModel
 
 	/**
 	 * for google/organic
+	 * not supported for google/websearch
 	 * @param bool $resolve_poisoned_results
 	 * @return $this
 	 */
