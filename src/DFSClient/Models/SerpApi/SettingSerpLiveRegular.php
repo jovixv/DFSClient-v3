@@ -158,7 +158,7 @@ class SettingSerpLiveRegular extends AbstractModel
 	}
 
 	/**
-	 * for google/organic, google/websearch
+	 * for google/organic, google/web_mode
 	 * @param bool $group_organic_results
 	 * @return $this
 	 */
@@ -168,7 +168,7 @@ class SettingSerpLiveRegular extends AbstractModel
 	}
 
 	/**
-	 * for google/organic, google/search_by_image, google/news, google/local_finder, google/websearch
+	 * for google/organic, google/search_by_image, google/news, google/local_finder, google/web_mode
 	 * @param bool $resolve_goto_urls
 	 * @return $this
 	 */
@@ -179,7 +179,7 @@ class SettingSerpLiveRegular extends AbstractModel
 
 	/**
 	 * for google/organic
-	 * not supported for google/websearch
+	 * not supported for google/web_mode
 	 * @param bool $resolve_poisoned_results
 	 * @return $this
 	 */
